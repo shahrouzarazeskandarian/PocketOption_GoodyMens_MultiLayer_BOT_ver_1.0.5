@@ -1,4 +1,4 @@
-# PocketOption GoodyMens BOT v1.0
+# PocketOption GoodyMens MultiLayer BOT v1.0
 
 ![PocketOption GoodyMens BOT](PocketOption_GoodyMens_BOT.png)
 
