@@ -4,7 +4,7 @@
 
 **Smart Trading Bot for Pocket Option**
 
-Welcome to PocketOption GoodyMens BOT!
+Welcome to PocketOption GoodyMens MultiLayer BOT!
 
 ## 🚀 Features
 
@@ -14,6 +14,78 @@ Welcome to PocketOption GoodyMens BOT!
 - Modern User Interface
 - Easy to Use
 
+# Multi-Layer Trading Strategy
+### Multi-Layer Market Analysis System | Version 1.0
+
+The **Multi-Layer Strategy** is an intelligent trading system designed to identify potential trading opportunities by analyzing both the overall market direction and shorter-term price movements.
+
+Its primary objective is to identify opportunities that align with the main market trend, while waiting for suitable confirmation before entering a trade.
+
+Rather than reacting to every price movement, the system follows a structured decision-making process.
+
+### How Does the Strategy Work?
+
+**1. Identifying the Main Market Direction**
+
+The system first evaluates the overall market condition to determine whether the market has a stronger upward or downward bias. It also assesses the strength and reliability of the prevailing movement.
+
+**2. Identifying Potential Entry Opportunities**
+
+Once the main direction is established, the system waits for a temporary price correction and looks for signs that the price may resume moving in the original direction.
+
+This approach helps avoid entering trades solely because of sudden or isolated price movements.
+
+**3. Confirming Entry Conditions**
+
+Before generating a trading signal, the system evaluates several independent market factors.
+
+These checks are designed to determine whether the price movement has sufficient strength and alignment to support a potential entry.
+
+If the required conditions are not confirmed together, the system does not generate an entry signal.
+
+**4. Evaluating Risk Conditions**
+
+The system also checks for potentially unfavorable market situations, including:
+
+- Unusually large or rapid price movements
+- Price approaching important potential reversal areas
+- Insufficient room for further price movement
+- Weak market trends or missing confirmations
+
+Under such conditions, the system may reject a trade even when the general market direction is identifiable.
+
+### Key Features
+
+- Multi-timeframe market analysis
+- Trading opportunities aligned with the main market direction
+- Identification of temporary price corrections
+- Multiple confirmation stages before signal generation
+- Filters designed to avoid unfavorable market conditions
+- Designed for Forex and OTC markets
+- Developed for trades with a 5-minute expiration time
+
+### Trading Signals
+
+The system produces three possible outputs:
+
+- **BUY:** Conditions for a potential upward trade have been confirmed.
+- **SELL:** Conditions for a potential downward trade have been confirmed.
+- **NO SIGNAL:** Market conditions are not suitable, or the required confirmations are incomplete.
+
+### Trading Philosophy
+
+The Multi-Layer Strategy focuses on selectivity rather than generating an excessive number of trades.
+
+Its approach is to avoid uncertain market conditions and require multiple confirmations before identifying a potential trading opportunity.
+
+### Important Performance Disclaimer
+
+Multi-Layer is a market analysis and trading signal generation system. Its actual performance must be evaluated through historical backtesting and demo-account testing.
+
+No trading strategy can guarantee profits or successful outcomes on every trade. Results depend on market conditions, the selected asset, data quality, and execution settings.
+
+**Multi-Layer — Structured Analysis, More Selective Entries, Multiple Confirmation Filters.**
+
 ## 💰 Special Launch Price
 
 # 100 USDT
@@ -22,7 +94,7 @@ One-time introductory launch price.
 
 ## 📦 What You Get
 
-- PocketOption GoodyMens BOT v1.0
+- PocketOption GoodyMens MultiLayer BOT v1.0
 - EXE Application Installer
 - Installation Instructions
 - SSID Setup Instructions
@@ -58,7 +130,7 @@ Use the software responsibly.
 
 ---
 
-**Product:** PocketOption GoodyMens BOT
+**Product:** PocketOption GoodyMens MultiLayer BOT
 
 **Version:** 1.0
 
